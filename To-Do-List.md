@@ -1,5 +1,5 @@
 ### Books
-1. Automating the Boring Stuff using Python - `25% Completed`
+1. Automating the Boring Stuff using Python - `33% Completed`
 2. Python for Data Analysis - `15% Completed`
 3. Interpretable Machine Learning - `10% Completed`
 
